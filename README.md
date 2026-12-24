@@ -1,1 +1,1 @@
-# Kareem-equity-
+# Kareem-equity
